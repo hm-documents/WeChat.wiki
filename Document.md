@@ -6,7 +6,8 @@ JeeWx，敏捷微信开发，简称“捷微”，捷微是一款免费开源的
 ### 5、微信公众账号那些事——了解服务号和订阅号，编辑模式与开发模式 
    [微信公众号 订阅号与服务号的区别](http://www.cnblogs.com/polk6/p/6351758.html)     
    [微信的订阅号和服务号如何区分](https://www.zhihu.com/question/21289814)
-### 6、微信公众号消息的接收与响应
+### 6、微信公众号消息的接收与响应   
+   微信公众平台与开发者之间的数据交互是通过XML完成的，既然用到XML，当然得遵循规范，所以在着手开发之前先看看官方接口文档提供的XML规范。  
    [微信公众号消息的接收与响应](http://kklin.farbox.com/post/ying-yong-kai-fa/wei-xin-gong-zhong-hao/2-wei-xin-gong-zhong-hao-xiao-xi-de-jie-shou-yu-xiang-ying)    
    [微信公众平台与手机的交互](https://blog.csdn.net/hanxuemin12345/article/details/43972999)
 
