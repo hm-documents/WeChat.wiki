@@ -13,4 +13,6 @@ JeeWx，敏捷微信开发，简称“捷微”，捷微是一款免费开源的
 ### 7、[微信公众号开发总结](https://www.liuchungui.com/blog/2016/08/01/wei-xin-gong-zhong-hao-kai-fa-zong-jie/)   
    [微信公众平台开发入门教程](https://blog.csdn.net/hahohehehe/article/details/78692916)   
    [教你3分钟快速开发微信公众号[订阅号][服务号]](https://blog.csdn.net/antgan/article/details/51717424)   
+### 8、[公众号如何关联小程序](http://www.ifanr.com/minapp/862084)  
+   [小程序如何关联公众号](http://www.ifanr.com/minapp/916528)
 
