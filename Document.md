@@ -1,10 +1,12 @@
-###  1.[JeeWx捷微](http://www.jeewx.com)   
+###  1、[JeeWx捷微](http://www.jeewx.com)   
 JeeWx，敏捷微信开发，简称“捷微”，捷微是一款免费开源的JAVA微信公众账号  
-###  2.[微信公众平台向特定用户推送消息](https://www.cnblogs.com/zhuqil/p/3354640.html)
-###  3.[微信 公众号 事件提醒 如何实现主动给用户推送消息](https://www.crifan.com/wexin_public_event_notification_how_to_push_message_to_user/)
-### 4.[微信服务号怎样做到每天推送一条消息?](https://www.zhihu.com/question/21692559)
-### 5.微信公众账号那些事——了解服务号和订阅号，编辑模式与开发模式 
+###  2、[微信公众平台向特定用户推送消息](https://www.cnblogs.com/zhuqil/p/3354640.html)
+###  3、[微信 公众号 事件提醒 如何实现主动给用户推送消息](https://www.crifan.com/wexin_public_event_notification_how_to_push_message_to_user/)
+### 4、[微信服务号怎样做到每天推送一条消息?](https://www.zhihu.com/question/21692559)
+### 5、微信公众账号那些事——了解服务号和订阅号，编辑模式与开发模式 
    [微信公众号 订阅号与服务号的区别](http://www.cnblogs.com/polk6/p/6351758.html)     
    [微信的订阅号和服务号如何区分](https://www.zhihu.com/question/21289814)
-   
+### 6、微信公众号消息的接收与响应
+   [微信公众号消息的接收与响应](http://kklin.farbox.com/post/ying-yong-kai-fa/wei-xin-gong-zhong-hao/2-wei-xin-gong-zhong-hao-xiao-xi-de-jie-shou-yu-xiang-ying)    
+   [微信公众平台与手机的交互](https://blog.csdn.net/hanxuemin12345/article/details/43972999)
 
