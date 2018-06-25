@@ -10,5 +10,7 @@ JeeWx，敏捷微信开发，简称“捷微”，捷微是一款免费开源的
    微信公众平台与开发者之间的数据交互是通过XML完成的，既然用到XML，当然得遵循规范，所以在着手开发之前先看看官方接口文档提供的XML规范。  
    [微信公众号消息的接收与响应](http://kklin.farbox.com/post/ying-yong-kai-fa/wei-xin-gong-zhong-hao/2-wei-xin-gong-zhong-hao-xiao-xi-de-jie-shou-yu-xiang-ying)    
    [微信公众平台与手机的交互](https://blog.csdn.net/hanxuemin12345/article/details/43972999)  
-### 7、[微信公众号开发总结](https://www.liuchungui.com/blog/2016/08/01/wei-xin-gong-zhong-hao-kai-fa-zong-jie/)
+### 7、[微信公众号开发总结](https://www.liuchungui.com/blog/2016/08/01/wei-xin-gong-zhong-hao-kai-fa-zong-jie/)   
+   [微信公众平台开发入门教程](https://blog.csdn.net/hahohehehe/article/details/78692916)   
+   [教你3分钟快速开发微信公众号[订阅号][服务号]](https://blog.csdn.net/antgan/article/details/51717424)   
 
