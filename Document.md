@@ -18,4 +18,5 @@ JeeWx，敏捷微信开发，简称“捷微”，捷微是一款免费开源的
    [微信再放大招，小程序与公众号将彻底打通](http://tech.sina.com.cn/roll/2017-07-15/doc-ifyiaewh9229703.shtml)  
    [刚刚，微信「小程序 → 公众号」关注通道正式开放了！](http://www.ifanr.com/minapp/905334)   
    [小程序模板消息是什么，它有哪些限制？](http://www.ifanr.com/minapp/887656)  
-### 9、[微信小程序和微信公众号有什么区别](https://www.zhihu.com/question/53845035)
+### 9、[微信小程序和微信公众号有什么区别](https://www.zhihu.com/question/53845035)  
+### 10、[解读微信小程序（微信公众号里的OpenId是什么？UnionID又是什么）](https://www.kancloud.cn/qq2864694601/liangbo_xiaochengxu/368564)
