@@ -14,5 +14,7 @@ JeeWx，敏捷微信开发，简称“捷微”，捷微是一款免费开源的
    [微信公众平台开发入门教程](https://blog.csdn.net/hahohehehe/article/details/78692916)   
    [教你3分钟快速开发微信公众号[订阅号][服务号]](https://blog.csdn.net/antgan/article/details/51717424)   
 ### 8、[公众号如何关联小程序](http://www.ifanr.com/minapp/862084)  
-   [小程序如何关联公众号](http://www.ifanr.com/minapp/916528)
-
+   [小程序如何关联公众号](http://www.ifanr.com/minapp/916528)  
+   [微信再放大招，小程序与公众号将彻底打通](http://tech.sina.com.cn/roll/2017-07-15/doc-ifyiaewh9229703.shtml)  
+   [刚刚，微信「小程序 → 公众号」关注通道正式开放了！](http://www.ifanr.com/minapp/905334)   
+   [小程序模板消息是什么，它有哪些限制？](http://www.ifanr.com/minapp/887656)  
